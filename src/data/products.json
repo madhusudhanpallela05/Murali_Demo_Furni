@@ -1,0 +1,604 @@
+[
+  {
+    "id": "mfm-01",
+    "slug": "royal-wooden-sofa-set",
+    "name": "Royal Wooden Sofa Set",
+    "category": "Sofa Sets",
+    "room": "Living Room",
+    "samplePrice": 34999,
+    "material": "Solid Sheesham Wood & Linen Blend",
+    "dimensions": "210 x 85 x 92 cm (3-Seater)",
+    "seatingCapacity": "5 Seater (3+1+1 Configuration)",
+    "colors": [
+      { "name": "Dark Walnut & Cream", "hex": "#38271D" },
+      { "name": "Honey Teak & Sand", "hex": "#8B5A2B" },
+      { "name": "Espresso & Warm Taupe", "hex": "#2B1E17" }
+    ],
+    "imageUrl": "/src/assets/images/product_wooden_sofa_1797255282586.jpg",
+    "illustrationVariant": "carved-sofa",
+    "description": "Hand-carved solid wood backrest paired with high-density cream cushions for timeless Indian drawing rooms.",
+    "featured": true,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-02",
+    "slug": "luxury-l-shaped-sofa",
+    "name": "Luxury L-Shaped Sofa",
+    "category": "Sofa Sets",
+    "room": "Living Room",
+    "samplePrice": 42999,
+    "material": "Kiln-Dried Timber Frame & Bouclé Fabric",
+    "dimensions": "275 x 175 x 82 cm",
+    "seatingCapacity": "6 Seater Corner Lounge",
+    "colors": [
+      { "name": "Warm Cream Bouclé", "hex": "#EAE3D5" },
+      { "name": "Walnut & Oatmeal", "hex": "#8E7B68" },
+      { "name": "Charcoal Weave", "hex": "#363636" }
+    ],
+    "imageUrl": "/src/assets/images/hero_living_room_1797255284199.jpg",
+    "illustrationVariant": "l-sofa",
+    "description": "Low-profile walnut plinth base supporting deep, plush corner seating tailored for spacious family lounges.",
+    "featured": true,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-03",
+    "slug": "chesterfield-velvet-3-seater",
+    "name": "Chesterfield Tufted 3-Seater Sofa",
+    "category": "Sofa Sets",
+    "room": "Living Room",
+    "samplePrice": 38499,
+    "material": "Teakwood Legs & Performance Velvet",
+    "dimensions": "218 x 90 x 78 cm",
+    "seatingCapacity": "3 Seater",
+    "colors": [
+      { "name": "Cognac Tan", "hex": "#9B5B32" },
+      { "name": "Olive Moss", "hex": "#55614B" },
+      { "name": "Dark Walnut", "hex": "#38271D" }
+    ],
+    "illustrationVariant": "chesterfield-sofa",
+    "description": "Deep button-tufted backrest with rolled arms and solid turned wooden legs for refined living spaces.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-04",
+    "slug": "compact-2-seater-loveseat",
+    "name": "Aarav Compact 2-Seater Loveseat",
+    "category": "Sofa Sets",
+    "room": "Living Room",
+    "samplePrice": 19999,
+    "material": "Solid Mango Wood & Cotton Weave",
+    "dimensions": "152 x 82 x 80 cm",
+    "seatingCapacity": "2 Seater",
+    "colors": [
+      { "name": "Warm Cream", "hex": "#EDE6D8" },
+      { "name": "Muted Gold Ochre", "hex": "#B58B52" },
+      { "name": "Charcoal Grey", "hex": "#454545" }
+    ],
+    "illustrationVariant": "loveseat",
+    "description": "Space-conscious two-seater crafted for apartment living rooms, reading corners, or guest suites.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-05",
+    "slug": "king-size-storage-bed",
+    "name": "King Size Storage Bed",
+    "category": "Beds & Mattresses",
+    "room": "Bedroom",
+    "samplePrice": 28999,
+    "material": "Engineered Walnut & Solid Wood Frame",
+    "dimensions": "212 x 190 x 106 cm (King 72x78 in)",
+    "colors": [
+      { "name": "Dark Walnut", "hex": "#38271D" },
+      { "name": "Honey Teak", "hex": "#8B5A2B" },
+      { "name": "Smoked Oak", "hex": "#5E483A" }
+    ],
+    "imageUrl": "/src/assets/images/hero_bedroom_suite_1797255284398.jpg",
+    "illustrationVariant": "king-storage-bed",
+    "description": "Generous under-bed hydraulic lift storage paired with a fluted solid wood headboard and whisper-quiet slats.",
+    "featured": true,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-06",
+    "slug": "queen-size-bed",
+    "name": "Queen Size Bed",
+    "category": "Beds & Mattresses",
+    "room": "Bedroom",
+    "samplePrice": 21999,
+    "material": "Seasoned Sheesham Wood",
+    "dimensions": "208 x 160 x 98 cm (Queen 60x78 in)",
+    "colors": [
+      { "name": "Natural Teak", "hex": "#9C6B3F" },
+      { "name": "Dark Walnut", "hex": "#38271D" }
+    ],
+    "illustrationVariant": "queen-bed",
+    "description": "Clean-lined solid wood platform bed with tapered legs and ventilated mattress support.",
+    "featured": true,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-07",
+    "slug": "upholstered-hydraulic-king-bed",
+    "name": "Noor Upholstered Hydraulic Bed",
+    "category": "Beds & Mattresses",
+    "room": "Bedroom",
+    "samplePrice": 35499,
+    "material": "Teak Frame & Cream Linen Upholstery",
+    "dimensions": "216 x 192 x 114 cm",
+    "colors": [
+      { "name": "Cream Linen", "hex": "#EAE3D5" },
+      { "name": "Warm Taupe", "hex": "#9A8B7A" },
+      { "name": "Charcoal Linen", "hex": "#3F3F3F" }
+    ],
+    "illustrationVariant": "upholstered-bed",
+    "description": "Softly padded winged headboard wrapped in breathable linen weave over a deep box-storage chassis.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-08",
+    "slug": "dual-comfort-orthopedic-mattress",
+    "name": "Dual-Comfort Orthopedic Mattress",
+    "category": "Beds & Mattresses",
+    "room": "Bedroom",
+    "samplePrice": 14999,
+    "material": "High-Resilience Foam & Memory Layer",
+    "dimensions": "198 x 183 x 20 cm (8-inch King)",
+    "colors": [
+      { "name": "Ivory Knit", "hex": "#F4EFE6" },
+      { "name": "Warm Beige Trim", "hex": "#C8B8A2" }
+    ],
+    "illustrationVariant": "mattress",
+    "description": "Zoned spine support with breathable knitted fabric top and flip-ready firm and medium-plush surfaces.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-09",
+    "slug": "premium-dining-table",
+    "name": "Premium Dining Table",
+    "category": "Dining Tables",
+    "room": "Dining Room",
+    "samplePrice": 24999,
+    "material": "Solid Teakwood & Upholstered Chairs",
+    "dimensions": "180 x 95 x 76 cm",
+    "seatingCapacity": "6 Seater",
+    "colors": [
+      { "name": "Dark Walnut & Cream", "hex": "#38271D" },
+      { "name": "Warm Teak", "hex": "#8B5A2B" }
+    ],
+    "imageUrl": "/src/assets/images/hero_dining_room_1797255284196.jpg",
+    "illustrationVariant": "dining-6-marble",
+    "description": "Elegant family dining table crafted from seasoned teakwood with smoothly beveled edges and cushioned chairs.",
+    "featured": true,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-10",
+    "slug": "travertine-teak-6-seater-dining",
+    "name": "Honed Travertine 6-Seater Dining Set",
+    "category": "Dining Tables",
+    "room": "Dining Room",
+    "samplePrice": 46999,
+    "material": "Italian Travertine Top & Walnut Base",
+    "dimensions": "195 x 100 x 76 cm",
+    "seatingCapacity": "6 Seater",
+    "colors": [
+      { "name": "Sand Travertine & Walnut", "hex": "#D8CBB8" },
+      { "name": "Ivory Stone & Espresso", "hex": "#38271D" }
+    ],
+    "illustrationVariant": "dining-classic",
+    "description": "Statement stone dining top anchored by architectural walnut legs and six curved dining chairs.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-11",
+    "slug": "compact-4-seater-sheesham-dining",
+    "name": "Kaveri 4-Seater Dining Set",
+    "category": "Dining Tables",
+    "room": "Dining Room",
+    "samplePrice": 19499,
+    "material": "Solid Sheesham Wood",
+    "dimensions": "120 x 85 x 76 cm",
+    "seatingCapacity": "4 Seater",
+    "colors": [
+      { "name": "Honey Oak", "hex": "#9C6B3F" },
+      { "name": "Dark Walnut", "hex": "#38271D" }
+    ],
+    "illustrationVariant": "dining-4-wood",
+    "description": "Compact four-seater dining set ideal for modern kitchens and cozy dining alcoves.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-12",
+    "slug": "modern-sliding-wardrobe",
+    "name": "Modern Sliding Wardrobe",
+    "category": "Wardrobes",
+    "room": "Bedroom",
+    "samplePrice": 32999,
+    "material": "Walnut Laminate, Fluted Glass & Brass",
+    "dimensions": "200 x 60 x 215 cm",
+    "colors": [
+      { "name": "Dark Walnut & Fluted Glass", "hex": "#38271D" },
+      { "name": "Cashmere Cream & Gold", "hex": "#DCD2C2" }
+    ],
+    "imageUrl": "/src/assets/images/product_sliding_wardrobe_1797255284071.jpg",
+    "illustrationVariant": "sliding-wardrobe",
+    "description": "Smooth soft-close sliding doors featuring fluted privacy glass, hanging rails, and integrated internal drawers.",
+    "featured": true,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-13",
+    "slug": "3-door-teak-hinged-wardrobe",
+    "name": "Godavari 3-Door Hinged Wardrobe",
+    "category": "Wardrobes",
+    "room": "Bedroom",
+    "samplePrice": 29499,
+    "material": "Teak Veneer & Hardwood Core",
+    "dimensions": "155 x 58 x 208 cm",
+    "colors": [
+      { "name": "Rich Teak", "hex": "#7D4E2D" },
+      { "name": "Dark Walnut", "hex": "#38271D" }
+    ],
+    "illustrationVariant": "hinged-wardrobe",
+    "description": "Three-bay wardrobe offering full-length hanging space, lockable valuables drawer, and adjustable shelving.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-14",
+    "slug": "two-door-mirror-wardrobe",
+    "name": "Vastra 2-Door Mirror Wardrobe",
+    "category": "Wardrobes",
+    "room": "Bedroom",
+    "samplePrice": 22999,
+    "material": "Engineered Wood & Full Mirror",
+    "dimensions": "110 x 55 x 198 cm",
+    "colors": [
+      { "name": "Warm Oak", "hex": "#A67C52" },
+      { "name": "Matte Walnut", "hex": "#38271D" }
+    ],
+    "illustrationVariant": "mirror-wardrobe",
+    "description": "Space-saving two-door almirah combining an exterior dressing mirror with deep folded-garment shelves.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-15",
+    "slug": "executive-office-chair",
+    "name": "Executive Office Chair",
+    "category": "Office Furniture",
+    "room": "Home Office",
+    "samplePrice": 7999,
+    "material": "Cognac Faux Leather & Walnut Armrests",
+    "dimensions": "66 x 64 x 118 cm",
+    "seatingCapacity": "Single Seater",
+    "colors": [
+      { "name": "Cognac Saddle", "hex": "#9B5B32" },
+      { "name": "Charcoal Black", "hex": "#252525" },
+      { "name": "Warm Taupe", "hex": "#8D7B68" }
+    ],
+    "illustrationVariant": "executive-chair",
+    "description": "High-back ergonomic desk chair featuring lumbar support, tilt lock mechanism, and silent caster wheels.",
+    "featured": true,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-16",
+    "slug": "solid-walnut-executive-desk",
+    "name": "Solid Walnut Executive Desk",
+    "category": "Office Furniture",
+    "room": "Home Office",
+    "samplePrice": 21499,
+    "material": "American Walnut Veneer & Brass",
+    "dimensions": "155 x 72 x 76 cm",
+    "colors": [
+      { "name": "Dark Walnut", "hex": "#38271D" },
+      { "name": "Natural Oak", "hex": "#A67C52" }
+    ],
+    "imageUrl": "/src/assets/images/product_office_recliner_1797255284743.jpg",
+    "illustrationVariant": "executive-desk",
+    "description": "Generous work surface with concealed cable routing and soft-close stationery drawers for refined home offices.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-17",
+    "slug": "ergonomic-mesh-study-chair",
+    "name": "ErgoFlex Breathable Mesh Chair",
+    "category": "Office Furniture",
+    "room": "Home Office",
+    "samplePrice": 6499,
+    "material": "Breathable Mesh & Nylon Frame",
+    "dimensions": "62 x 60 x 106 cm",
+    "seatingCapacity": "Single Seater",
+    "colors": [
+      { "name": "Graphite Black", "hex": "#2E2E2E" },
+      { "name": "Stone Grey", "hex": "#7D7D7D" }
+    ],
+    "illustrationVariant": "mesh-chair",
+    "description": "Adjustable height and breathable mesh backrest designed for long study or work-from-home sessions.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-18",
+    "slug": "luxury-recliner",
+    "name": "Luxury Recliner",
+    "category": "Chairs & Recliners",
+    "room": "Living Room",
+    "samplePrice": 18999,
+    "material": "Suede Touch Fabric & Steel Reclining Frame",
+    "dimensions": "94 x 96 x 102 cm",
+    "seatingCapacity": "Single Seater",
+    "colors": [
+      { "name": "Mocha Brown", "hex": "#5C4033" },
+      { "name": "Warm Taupe", "hex": "#9A8B7A" },
+      { "name": "Charcoal", "hex": "#303030" }
+    ],
+    "illustrationVariant": "recliner",
+    "description": "Plush high-back single-seater recliner with smooth manual leg-rest extension and pocket-spring seat.",
+    "featured": true,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-19",
+    "slug": "handcrafted-teak-armchair",
+    "name": "Malabar Teakwood Lounge Armchair",
+    "category": "Chairs & Recliners",
+    "room": "Living Room",
+    "samplePrice": 11499,
+    "material": "Solid Teakwood & Woven Cane",
+    "dimensions": "70 x 74 x 82 cm",
+    "seatingCapacity": "Single Seater",
+    "colors": [
+      { "name": "Teak & Cream Linen", "hex": "#8B5A2B" },
+      { "name": "Dark Walnut & Sand", "hex": "#38271D" }
+    ],
+    "illustrationVariant": "teak-armchair",
+    "description": "Angled solid teakwood armchair with breathable rattan side panels and removable seat cushions.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-20",
+    "slug": "boucle-accent-lounge-chair",
+    "name": "Sana Sculpted Accent Chair",
+    "category": "Chairs & Recliners",
+    "room": "Bedroom",
+    "samplePrice": 13999,
+    "material": "Bouclé Fabric & Ash Wood",
+    "dimensions": "76 x 78 x 76 cm",
+    "seatingCapacity": "Single Seater",
+    "colors": [
+      { "name": "Ivory Bouclé", "hex": "#EFE9DD" },
+      { "name": "Muted Gold Velvet", "hex": "#B58B52" }
+    ],
+    "illustrationVariant": "accent-chair",
+    "description": "Curved barrel-back accent chair adding warmth and sculptural presence to bedrooms or living rooms.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-21",
+    "slug": "wooden-tv-unit",
+    "name": "Wooden TV Unit",
+    "category": "TV Units",
+    "room": "Living Room",
+    "samplePrice": 12999,
+    "material": "Sheesham Wood & Matte Finish",
+    "dimensions": "165 x 42 x 52 cm (Up to 65-inch TV)",
+    "colors": [
+      { "name": "Dark Walnut", "hex": "#38271D" },
+      { "name": "Honey Teak", "hex": "#8B5A2B" }
+    ],
+    "illustrationVariant": "tv-unit-low",
+    "description": "Low-slung media console with open set-top box bays, enclosed cabinets, and concealed wire pass-through.",
+    "featured": true,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-22",
+    "slug": "fluted-walnut-floating-console",
+    "name": "Fluted Walnut Media Console",
+    "category": "TV Units",
+    "room": "Living Room",
+    "samplePrice": 15499,
+    "material": "Walnut Veneer & Brass Trim",
+    "dimensions": "180 x 38 x 45 cm",
+    "colors": [
+      { "name": "Walnut & Gold", "hex": "#38271D" },
+      { "name": "Warm Oak", "hex": "#A67C52" }
+    ],
+    "illustrationVariant": "tv-unit-fluted",
+    "description": "Tambour-fluted sliding doors with brushed gold accents designed for clean, wire-free living rooms.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-23",
+    "slug": "full-wall-entertainment-unit",
+    "name": "Grandeur Full-Wall Entertainment Unit",
+    "category": "TV Units",
+    "room": "Living Room",
+    "samplePrice": 27999,
+    "material": "Engineered Wood & Display Glass",
+    "dimensions": "220 x 45 x 185 cm",
+    "colors": [
+      { "name": "Walnut & Cream", "hex": "#38271D" },
+      { "name": "Smoked Oak", "hex": "#5E483A" }
+    ],
+    "illustrationVariant": "tv-unit-wall",
+    "description": "Complete living room focal wall combining TV backdrop paneling, glass curio shelves, and deep drawers.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-24",
+    "slug": "arch-mirror-walnut-dressing-table",
+    "name": "Arch Mirror Walnut Dressing Table",
+    "category": "Dressing Tables",
+    "room": "Bedroom",
+    "samplePrice": 14499,
+    "material": "Solid Wood & Brass Frame Mirror",
+    "dimensions": "95 x 42 x 168 cm",
+    "colors": [
+      { "name": "Dark Walnut", "hex": "#38271D" },
+      { "name": "Natural Teak", "hex": "#9C6B3F" }
+    ],
+    "illustrationVariant": "dressing-arch",
+    "description": "Arched brass-rimmed mirror paired with two velvet-lined organizer drawers and matching cushioned stool.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-25",
+    "slug": "compact-dressing-console-stool",
+    "name": "Maya Compact Dressing Console",
+    "category": "Dressing Tables",
+    "room": "Bedroom",
+    "samplePrice": 10999,
+    "material": "Engineered Wood & Cushion Stool",
+    "dimensions": "78 x 40 x 155 cm",
+    "colors": [
+      { "name": "Cashmere Cream", "hex": "#EAE3D5" },
+      { "name": "Walnut", "hex": "#38271D" }
+    ],
+    "illustrationVariant": "dressing-compact",
+    "description": "Streamlined bedroom vanity with tall storage mirror door and tuck-under upholstered ottoman stool.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-26",
+    "slug": "full-length-vanity-dressing-unit",
+    "name": "Full-Length Storage Dressing Unit",
+    "category": "Dressing Tables",
+    "room": "Bedroom",
+    "samplePrice": 17999,
+    "material": "Teak Veneer & Tempered Mirror",
+    "dimensions": "105 x 44 x 185 cm",
+    "colors": [
+      { "name": "Dark Walnut", "hex": "#38271D" },
+      { "name": "Honey Teak", "hex": "#8B5A2B" }
+    ],
+    "illustrationVariant": "dressing-vanity",
+    "description": "Floor-to-top mirror flanked by hidden jewelry & cosmetic shelves plus soft-close lower drawers.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-27",
+    "slug": "designer-coffee-table",
+    "name": "Designer Coffee Table",
+    "category": "Coffee Tables",
+    "room": "Living Room",
+    "samplePrice": 5999,
+    "material": "Sheesham Wood & Tempered Glass",
+    "dimensions": "110 x 60 x 42 cm",
+    "colors": [
+      { "name": "Dark Walnut", "hex": "#38271D" },
+      { "name": "Honey Oak", "hex": "#9C6B3F" }
+    ],
+    "illustrationVariant": "coffee-designer",
+    "description": "Sleek center table with lower magazine shelf and warm walnut grain crafted to anchor any sofa arrangement.",
+    "featured": true,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-28",
+    "slug": "round-travertine-brass-center-table",
+    "name": "Round Travertine & Brass Coffee Table",
+    "category": "Coffee Tables",
+    "room": "Living Room",
+    "samplePrice": 11999,
+    "material": "Honed Stone & Brushed Brass Base",
+    "dimensions": "90 x 90 x 40 cm",
+    "colors": [
+      { "name": "Cream Travertine & Gold", "hex": "#DFD4C2" },
+      { "name": "Walnut & Brass", "hex": "#38271D" }
+    ],
+    "illustrationVariant": "coffee-round",
+    "description": "Circular natural stone tabletop resting on fluted walnut pillars with muted gold accents.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-29",
+    "slug": "nesting-solid-wood-side-tables",
+    "name": "Duo Nesting Coffee Tables (Set of 2)",
+    "category": "Coffee Tables",
+    "room": "Living Room",
+    "samplePrice": 7499,
+    "material": "Solid Mango Wood & Matte Metal",
+    "dimensions": "75 x 75 x 45 cm / 55 x 55 x 38 cm",
+    "colors": [
+      { "name": "Walnut & Charcoal", "hex": "#38271D" },
+      { "name": "Natural Teak", "hex": "#8B5A2B" }
+    ],
+    "illustrationVariant": "coffee-nesting",
+    "description": "Versatile twin round tables that tuck neatly together or fan out when hosting guests.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-30",
+    "slug": "fluted-walnut-crockery-sideboard",
+    "name": "Fluted Walnut Crockery Sideboard",
+    "category": "Storage Furniture",
+    "room": "Dining Room",
+    "samplePrice": 18499,
+    "material": "Walnut Veneer & Brass Hardware",
+    "dimensions": "150 x 45 x 82 cm",
+    "colors": [
+      { "name": "Dark Walnut", "hex": "#38271D" },
+      { "name": "Warm Oak", "hex": "#A67C52" }
+    ],
+    "illustrationVariant": "sideboard",
+    "description": "Buffet cabinet with adjustable dinnerware shelves, cutlery drawers, and spacious serving top.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-31",
+    "slug": "entryway-shoe-cabinet-bench",
+    "name": "Foyer Shoe Cabinet with Cushioned Seat",
+    "category": "Storage Furniture",
+    "room": "Living Room",
+    "samplePrice": 8999,
+    "material": "Engineered Walnut & Linen Cushion",
+    "dimensions": "110 x 36 x 52 cm",
+    "colors": [
+      { "name": "Walnut & Cream", "hex": "#38271D" },
+      { "name": "Warm Teak", "hex": "#8B5A2B" }
+    ],
+    "illustrationVariant": "shoe-cabinet",
+    "description": "Ventilated louvered shoe storage bench storing up to 14 pairs while welcoming guests at the entrance.",
+    "featured": false,
+    "isDemoData": true
+  },
+  {
+    "id": "mfm-32",
+    "slug": "open-library-display-bookshelf",
+    "name": "Archivist Open Bookshelf & Curio Rack",
+    "category": "Storage Furniture",
+    "room": "Home Office",
+    "samplePrice": 13499,
+    "material": "Solid Sheesham Wood",
+    "dimensions": "95 x 35 x 182 cm",
+    "colors": [
+      { "name": "Dark Walnut", "hex": "#38271D" },
+      { "name": "Honey Sheesham", "hex": "#8B5A2B" }
+    ],
+    "illustrationVariant": "bookshelf",
+    "description": "Five-tier architectural bookshelf with lower enclosed cabinet for files, books, and home accents.",
+    "featured": false,
+    "isDemoData": true
+  }
+]

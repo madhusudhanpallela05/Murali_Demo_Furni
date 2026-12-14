@@ -1,0 +1,6 @@
+{
+  "name": "Murali Furniture Mall",
+  "description": "Premium furniture showroom in Anakapalle, Andhra Pradesh showcasing luxury sofas, beds, dining sets, wardrobes, and office furniture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
