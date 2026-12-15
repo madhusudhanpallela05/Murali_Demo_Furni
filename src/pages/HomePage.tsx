@@ -437,7 +437,7 @@ export const HomePage: React.FC = () => {
                 src={aboutShowroomPhoto}
                 alt="Murali Furniture Mall showroom interior"
                 loading="lazy"
-                referrerPolicy="no-referrer"
+                referrerPolicy={googlePlace.photos[0] ? 'origin' : 'no-referrer'}
                 className="w-full h-full object-cover"
               />
               {googlePlace.photos[0] && (

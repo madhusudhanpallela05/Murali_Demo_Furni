@@ -67,25 +67,49 @@ export const GoogleMapsDataProvider: React.FC<{ children: React.ReactNode }> = (
     const loadShowroomPlace = async () => {
       setPlaceData((prev) => ({ ...prev, status: 'loading' }));
       try {
-        const { places } = (await placesLib.Place.searchByText({
-          textQuery: 'Murali Furniture Mall Anakapalle Andhra Pradesh India',
-          fields: [
-            'id',
-            'displayName',
-            'formattedAddress',
-            'location',
-            'rating',
-            'userRatingCount',
-            'regularOpeningHours',
-            'nationalPhoneNumber',
-            'googleMapsURI',
-            'photos',
-            'reviews',
-          ],
+        const fields = [
+          'id',
+          'displayName',
+          'formattedAddress',
+          'location',
+          'rating',
+          'userRatingCount',
+          'regularOpeningHours',
+          'nationalPhoneNumber',
+          'googleMapsURI',
+          'photos',
+          'reviews',
+        ];
+
+        const anakapalleBias = {
+          center: { lat: 17.6913, lng: 83.0039 },
+          radius: 15000,
+        };
+
+        let { places } = (await placesLib.Place.searchByText({
+          textQuery: 'Murali Furniture Mall Anakapalle',
+          fields,
+          locationBias: anakapalleBias,
           language: 'en',
           region: 'IN',
-          maxResultCount: 3,
+          maxResultCount: 5,
         })) as unknown as { places: PlacesSearchPlace[] };
+
+        // Try more specific street/area query if first search returned no photos
+        const hasAnyPhoto = (places ?? []).some((p) => (p.photos?.length ?? 0) > 0);
+        if (!cancelled && (!places || places.length === 0 || !hasAnyPhoto)) {
+          const second = (await placesLib.Place.searchByText({
+            textQuery: 'Murali Furniture Woodpeta Anakapalle',
+            fields,
+            locationBias: anakapalleBias,
+            language: 'en',
+            region: 'IN',
+            maxResultCount: 5,
+          })) as unknown as { places: PlacesSearchPlace[] };
+          if (second.places && second.places.length > 0) {
+            places = [...(places ?? []), ...second.places];
+          }
+        }
 
         if (cancelled) return;
 
@@ -98,16 +122,21 @@ export const GoogleMapsDataProvider: React.FC<{ children: React.ReactNode }> = (
           return;
         }
 
-        // Prefer a place matching Murali Furniture in Anakapalle
+        // Prefer a place matching Murali Furniture that actually has photos
         const matched =
-          places.find((p) => p.displayName?.toLowerCase().includes('murali')) ?? places[0];
+          places.find(
+            (p) =>
+              p.displayName?.toLowerCase().includes('murali') && (p.photos?.length ?? 0) > 0
+          ) ??
+          places.find((p) => p.displayName?.toLowerCase().includes('murali')) ??
+          places[0];
 
         const photos: GoogleMapsPhotoItem[] = (matched.photos ?? [])
           .slice(0, 10)
           .map((photo) => {
             let uri = '';
             try {
-              uri = photo.getURI({ maxWidth: 1200 });
+              uri = photo.getURI({ maxWidth: 1000 });
             } catch {
               uri = '';
             }

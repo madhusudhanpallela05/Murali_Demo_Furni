@@ -65,10 +65,12 @@ export const ShowroomGallerySection: React.FC = () => {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [failedUrls, setFailedUrls] = useState<Record<string, boolean>>({});
 
+  const [showAllMapsPhotos, setShowAllMapsPhotos] = useState(false);
+
   const googleMapsItems: GalleryItem[] = googlePlace.photos.map((photo, idx) => ({
     id: `gmp-photo-${idx}`,
     src: photo.uri,
-    title: `Murali Furniture Mall — Google Maps Photo ${idx + 1}`,
+    title: `${googlePlace.displayName || 'Murali Furniture Mall'} — Google Maps Photo ${idx + 1}`,
     sourceLabel: 'From Google Maps',
     isGoogleMapsPhoto: true,
     attributionName: photo.authorAttributions[0]?.displayName,
@@ -76,7 +78,17 @@ export const ShowroomGallerySection: React.FC = () => {
     googleMapsURI: photo.googleMapsURI || googlePlace.googleMapsURI,
   }));
 
-  const combinedItems = [...googleMapsItems, ...REPRESENTATIVE_SHOWROOM_ITEMS].filter(
+  const visibleGoogleMapsItems = showAllMapsPhotos
+    ? googleMapsItems
+    : googleMapsItems.slice(0, 6);
+
+  const loadedGoogleMapsCount = visibleGoogleMapsItems.filter(
+    (item) => !failedUrls[item.src]
+  ).length;
+  const allVisibleMapsFailed =
+    visibleGoogleMapsItems.length > 0 && loadedGoogleMapsCount === 0;
+
+  const combinedItems = [...visibleGoogleMapsItems, ...REPRESENTATIVE_SHOWROOM_ITEMS].filter(
     (item) => !failedUrls[item.src]
   );
 
@@ -113,10 +125,36 @@ export const ShowroomGallerySection: React.FC = () => {
             <p className="text-sm sm:text-base text-[#252525]/70 mt-2 max-w-2xl">
               {t.sections.gallerySub}
             </p>
+            <p className="text-xs text-[#252525]/60 mt-1.5">
+              {googlePlace.status === 'loading' && 'Loading live showroom photos from Google Maps...'}
+              {googlePlace.status === 'loaded' &&
+                loadedGoogleMapsCount > 0 &&
+                `Showing ${loadedGoogleMapsCount} of ${googleMapsItems.length} live Google Maps photos along with representative showroom visuals.`}
+              {googlePlace.status === 'loaded' &&
+                allVisibleMapsFailed &&
+                'Live Google Maps photo URLs could not be loaded (demo quota or referrer restriction). Use the Google Maps link to view customer photos directly.'}
+              {googlePlace.status === 'loaded' &&
+                googleMapsItems.length === 0 &&
+                'Showing representative showroom visuals (Google Maps returned no public photos for this listing).'}
+              {(googlePlace.status === 'error' || googlePlace.status === 'not-found') &&
+                'Showing representative showroom visuals. Use the Google Maps link to view customer-uploaded photos directly on Google Maps.'}
+            </p>
           </div>
-          {googleMapsItems.length > 0 && googlePlace.googleMapsURI && (
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            {googleMapsItems.length > 6 && !showAllMapsPhotos && (
+              <button
+                type="button"
+                onClick={() => setShowAllMapsPhotos(true)}
+                className="px-4 py-2 rounded-lg border border-[#38271D]/20 bg-white text-xs font-medium text-[#38271D] hover:bg-[#38271D] hover:text-white transition-colors cursor-pointer whitespace-nowrap"
+              >
+                Show All {googleMapsItems.length} Google Maps Photos
+              </button>
+            )}
             <a
-              href={googlePlace.googleMapsURI}
+              href={
+                googlePlace.googleMapsURI ||
+                'https://www.google.com/maps/search/?api=1&query=Murali+Furniture+Mall+Anakapalle+Andhra+Pradesh+India'
+              }
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-sm font-medium text-[#38271D] hover:text-[#B58B52] underline underline-offset-4 whitespace-nowrap shrink-0"
@@ -124,7 +162,7 @@ export const ShowroomGallerySection: React.FC = () => {
               View Google Maps Photos
               <ExternalLink className="w-4 h-4" />
             </a>
-          )}
+          </div>
         </div>
 
         {/* Masonry-style responsive grid */}
@@ -143,7 +181,7 @@ export const ShowroomGallerySection: React.FC = () => {
                   src={item.src}
                   alt={item.title}
                   loading="lazy"
-                  referrerPolicy="no-referrer"
+                  referrerPolicy={item.isGoogleMapsPhoto ? 'origin' : 'no-referrer'}
                   onError={() =>
                     setFailedUrls((prev) => ({
                       ...prev,
@@ -216,7 +254,7 @@ export const ShowroomGallerySection: React.FC = () => {
             <img
               src={activeLightboxItem.src}
               alt={activeLightboxItem.title}
-              referrerPolicy="no-referrer"
+              referrerPolicy={activeLightboxItem.isGoogleMapsPhoto ? 'origin' : 'no-referrer'}
               className="max-h-[75vh] w-auto max-w-full rounded-lg object-contain"
             />
             <div className="text-center text-white/90 text-sm">

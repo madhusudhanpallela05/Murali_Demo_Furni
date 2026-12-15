@@ -64,7 +64,7 @@ export const AboutPage: React.FC = () => {
               <img
                 src={showroomPhoto}
                 alt="Murali Furniture Mall Showroom"
-                referrerPolicy="no-referrer"
+                referrerPolicy={googlePlace.photos[0] ? 'origin' : 'no-referrer'}
                 className="w-full h-full object-cover"
               />
             </div>
